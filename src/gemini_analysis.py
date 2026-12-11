@@ -3,7 +3,8 @@ import os
 from google import genai
 from google.genai import types
 from google.genai import errors
-API_KEY = os.getenv("GEMINI_API_KEY")
+import streamlit as st
+API_KEY = st.secrets.get("GEMINI_API_KEY",os.getenv("GEMINI_API_KEY"))
 if not API_KEY:
     raise ValueError(
         "GEMINI_API_KEY not found. Set the API key in your terminal."
