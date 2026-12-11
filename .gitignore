@@ -1,0 +1,11 @@
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.venv/
+venv/
+report_cache/
+charts/
+Sales_Management_Report.pdf
+gemini_report.json
+data/
