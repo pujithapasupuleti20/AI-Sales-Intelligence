@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+python-dotenv
+google-genai
+matplotlib
+reportlab
+openpyxl
